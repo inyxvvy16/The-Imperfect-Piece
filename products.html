@@ -1,0 +1,935 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | The Imperfect Piece</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- BACKGROUND VIDEO -->
+<!-- ========================= -->
+
+<video autoplay muted loop playsinline class="hero-video">
+    <source src="video/Bg video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+
+<!-- ========================= -->
+<!-- NAVIGATION -->
+<!-- ========================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="The Imperfect Piece Logo">
+            </a>
+
+            <h2>The Imperfect Piece</h2>
+
+        </div>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="products.html" class="active">Products</a>
+            </li>
+
+            <li>
+                <a href="gallery.html">Gallery</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            
+
+
+        <div class="wishlist-icon">
+            ❤️
+            <span class="wishlist-count">0</span>
+        </div>
+
+
+        <div class="menu-btn">
+            ☰
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ========================= -->
+<!-- PAGE TITLE -->
+<!-- ========================= -->
+
+<section class="page-title">
+
+    <h1>
+        Our Handmade Collection
+    </h1>
+
+    <p>
+        Crafted with love, made especially for you.
+    </p>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- SEARCH + FILTERS -->
+<!-- ========================= -->
+
+<section class="product-tools">
+
+    <div class="search-box">
+
+        <input
+            id="product-search"
+            type="text"
+            placeholder="Search products..."
+        >
+
+    </div>
+
+
+    <select id="category-filter">
+
+        <option value="all">
+            All Categories
+        </option>
+
+        <option value="Candles">
+            Candles
+        </option>
+
+        <option value="Diffuser">
+            Diffuser
+        </option>
+
+        <option value="Gift Box">
+            Gift Box
+        </option>
+
+    </select>
+
+
+    <select id="sort-filter">
+
+        <option value="default">
+            Sort By
+        </option>
+
+        <option value="low">
+            Price Low → High
+        </option>
+
+        <option value="high">
+            Price High → Low
+        </option>
+
+    </select>
+
+</section>
+
+
+<p class="product-count"></p>
+
+
+<!-- ========================= -->
+<!-- PRODUCTS -->
+<!-- ========================= -->
+
+<section class="products">
+
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card" data-category="Candles" data-price="399">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.1.png"
+                alt="Vanilla Velvet Candle"
+            >
+
+            <div class="product-badge">
+                ⭐ Best Seller
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Vanilla Velvet Candle
+            </h3>
+
+            <p>
+                Hand-poured soy candle with warm vanilla notes, creating a cozy and relaxing atmosphere.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱399
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card" data-category="Candles" data-price="449">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.2.png"
+                alt="Lavender Serenity Candle"
+            >
+
+            <div class="product-badge">
+                🌿 New Arrival
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Lavender Serenity Candle
+            </h3>
+
+            <p>
+                A calming lavender fragrance perfect for winding down after a long day.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱449
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card" data-category="Candles" data-price="499">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.3.png"
+                alt="Amber Sandalwood Luxury Candle"
+            >
+
+            <div class="product-badge">
+                🔥 Limited Edition
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Amber Sandalwood Luxury Candle
+            </h3>
+
+            <p>
+                Rich amber and sandalwood scent for a luxurious evening ambiance.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱499
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card" data-category="Diffuser" data-price="799">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.4.png"
+                alt="Signature Reed Diffuser"
+            >
+
+            <div class="product-badge">
+                ✨ Best Seller
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Signature Reed Diffuser
+            </h3>
+
+            <p>
+                Long-lasting reed diffuser with a soft vanilla and jasmine fragrance.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱799
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card" data-category="Diffuser" data-price="999">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.5.png"
+                alt="Ceramic Aroma Diffuser"
+            >
+
+            <div class="product-badge">
+                🆕 New Arrival
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Ceramic Aroma Diffuser
+            </h3>
+
+            <p>
+                Elegant ceramic diffuser that combines style and aromatherapy.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱999
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card" data-category="Diffuser" data-price="349">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.6.png"
+                alt="Linen Room Spray"
+            >
+
+            <div class="product-badge">
+                💸 15% OFF
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Linen Room Spray
+            </h3>
+
+            <p>
+                Fresh linen scent that instantly refreshes your home.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱349
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 7 -->
+
+    <div class="product-card" data-category="Gift Box" data-price="1799">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.7.png"
+                alt="Luxury Gift Box"
+            >
+
+            <div class="product-badge">
+                🎁 Best Seller
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Luxury Gift Box
+            </h3>
+
+            <p>
+                Includes a candle, diffuser, room spray, and personalized gift card.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱1,799
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 8 -->
+
+    <div class="product-card" data-category="Gift Box" data-price="1799">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.8.png"
+                alt="Moonlight Mist Perfume"
+            >
+
+            <div class="product-badge">
+                💎 Premium
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                Moonlight Mist Perfume
+            </h3>
+
+            <p>
+                Sophisticated fragrance with jasmine, bergamot, and cedarwood.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱1,799
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT 9 -->
+
+    <div class="product-card" data-category="Gift Box" data-price="2999">
+
+        <div class="product-image">
+
+            <img
+                src="images/prd.10.png"
+                alt="The Imperfect Piece Signature Collection"
+            >
+
+            <div class="product-badge">
+                👑 Exclusive
+            </div>
+
+            <button class="wishlist-btn" type="button">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="product-content">
+
+            <h3>
+                The Imperfect Piece Signature Collection
+            </h3>
+
+            <p>
+                Exclusive luxury bundle featuring the brand's finest products.
+            </p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <div class="bottom">
+
+                <div class="price">
+                    ₱2,999
+                </div>
+
+                <p class="stock">
+                    In Stock
+                </p>
+
+            </div>
+
+            <button class="cart-btn" type="button">
+                Add to Cart
+            </button>
+
+            <button class="quick-view-btn" type="button">
+                👁 Quick View
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- PRODUCT TABLE -->
+<!-- ========================= -->
+
+<section class="product-table-section">
+
+    <h2>
+        Product Collection
+    </h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>No.</th>
+                <th>Product Name</th>
+                <th>Price</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Vanilla Velvet Candle</td>
+                <td>₱399</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Lavender Serenity Candle</td>
+                <td>₱449</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Amber Sandalwood Luxury Candle</td>
+                <td>₱499</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Signature Reed Diffuser</td>
+                <td>₱799</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Ceramic Aroma Diffuser</td>
+                <td>₱999</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Linen Room Spray</td>
+                <td>₱349</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Luxury Gift Box</td>
+                <td>₱1,799</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Moonlight Mist Perfume</td>
+                <td>₱1,799</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>The Imperfect Piece Signature Collection</td>
+                <td>₱2,999</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+    <h2>
+        The Imperfect Piece
+    </h2>
+
+    <p>
+        Crafted with love, cherished forever.
+    </p>
+
+
+    <div class="footer-links">
+
+        <a
+            href="https://www.facebook.com/share/1AXKk4q7U5/"
+            target="_blank"
+            aria-label="Facebook"
+        >
+            <img src="images/FBlogo.png" alt="Facebook">
+        </a>
+
+
+        <a
+            href="https://www.instagram.com/_vvynix168?igsh=MTcxZW1xeWFrcXd3bQ=="
+            target="_blank"
+            aria-label="Instagram"
+        >
+            <img src="images/INlogo.png" alt="Instagram">
+        </a>
+
+
+        <a
+            href="https://www.tiktok.com/@nh4vz_16?_r=1&_t=ZS-98KMjUM4XS8"
+            target="_blank"
+            aria-label="TikTok"
+        >
+            <img src="images/Tlogo.png" alt="TikTok">
+        </a>
+
+
+        <a
+            href="mailto:margallovhaniceeirenejane@gmail.com"
+            aria-label="Gmail"
+        >
+            <img src="images/Tlogo.png" alt="Gmail">
+        </a>
+
+    </div>
+
+
+    <p class="copyright">
+        © 2026 The Imperfect Piece. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- ========================= -->
+<!-- QUICK VIEW -->
+<!-- ========================= -->
+
+<div class="quick-modal">
+
+    <div class="quick-box">
+
+        <button class="quick-close">
+            ✕
+        </button>
+
+        <img
+            class="quick-image"
+            src=""
+            alt="Product Preview"
+        >
+
+        <h2 class="quick-title">
+            Product Name
+        </h2>
+
+        <p class="quick-description">
+            Description
+        </p>
+
+        <h3 class="quick-price">
+            ₱0
+        </h3>
+
+        <button class="quick-add cart-btn">
+            Add To Cart
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================= -->
+<!-- MUSIC -->
+<!-- ========================= -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music/dl.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn">
+    🎵
+</button>
+
+
+<!-- ========================= -->
+<!-- JAVASCRIPT -->
+<!-- ========================= -->
+
+<script src="main.js"></script>
+<script src="wishlist.js"></script>
+<script src="Cart.js"></script>
+<script src="music.js"></script>
+
+</body>
+
+</html>
+```

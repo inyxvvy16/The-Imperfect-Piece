@@ -1,0 +1,82 @@
+<!-- ========================= -->
+<!-- FLOATING CART ICON -->
+<!-- ========================= -->
+
+<div class="cart-icon" id="cartIcon">
+
+    🛒
+
+    <span class="cart-count">
+        0
+    </span>
+
+</div>
+
+
+<!-- ========================= -->
+<!-- CART BOX -->
+<!-- ========================= -->
+
+<div class="cart-box" id="cartBox">
+
+    <!-- HIDE CART BUTTON -->
+
+    <button
+        id="hideCartBtn"
+        class="cart-hide-btn"
+        type="button"
+    >
+        ✕ Hide Cart
+    </button>
+
+
+    <!-- CART TITLE -->
+
+    <h2>
+        Your Cart 🛒
+    </h2>
+
+
+    <!-- CART ITEMS -->
+
+    <div class="cart-items">
+        <!-- Products will appear here -->
+    </div>
+
+
+    <!-- CART TOTAL -->
+
+    <h3 class="cart-total">
+        Total: ₱0
+    </h3>
+
+
+    <!-- CART ACTIONS -->
+
+    <div class="cart-actions">
+
+        <button
+            class="clear-cart-btn"
+            type="button"
+            onclick="clearCart()"
+        >
+            Clear Cart
+        </button>
+
+
+        <a
+            href="checkout.html"
+            class="checkout-link"
+        >
+            <button
+                class="checkout-btn"
+                type="button"
+            >
+                Checkout
+            </button>
+        </a>
+
+    </div>
+
+<script src="cart.js"></script>
+</div>

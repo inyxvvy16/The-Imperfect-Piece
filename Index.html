@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Imperfect Piece | Handmade Crafts</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CHANGE IF CSS IS IN ANOTHER FOLDER -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="products.js"></script>
+<body>
+
+
+<!-- LOADING SCREEN -->
+
+<div class="loader">
+
+    <div class="loader-logo">
+        COZY LUXURY
+    </div>
+
+</div>
+
+
+
+<!-- SCROLL PROGRESS -->
+
+<div class="scroll-progress"></div>
+
+
+
+<!-- CUSTOM CURSOR -->
+
+<div class="cursor"></div>
+
+<!-- ===================================== -->
+<!-- CHANGE VIDEO HERE -->
+<!-- ===================================== -->
+
+<video autoplay muted loop playsinline class="hero-video">
+    <source src="video/Bg video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- BACKGROUND VIDEO -->
+
+<div class="video-bg">
+
+    <video autoplay muted loop playsinline>
+        <source src="video/Bg video.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+
+<div class="video-overlay"></div>
+<!-- ===================================== -->
+<!-- NAVBAR -->
+<!-- ===================================== -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<!-- CHANGE LOGO HERE -->
+
+<img src="images/logo.png" alt="Logo">
+
+<h2>The Imperfect Piece</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html" class="active">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="cart.html">Your Cart</a></li>
+
+</ul>
+
+
+<div class="wishlist-icon">
+
+❤️
+
+<span class="wishlist-count">
+0
+</span>
+
+</div>
+
+<div class="menu-btn">
+
+☰
+
+</div>
+
+</nav>
+
+<div class="user-area">
+
+    <span id="welcome-user"></span>
+
+    <a href="signup.html" id="login-link">
+        Login
+    </a>
+
+    <button id="logout-btn" style="display:none;">
+        Logout
+    </button>
+
+</div>
+
+</header>
+
+
+<!-- 3 IMAGE HERO BANNER -->
+
+<section class="hero-slider">
+
+
+    <div class="slide active">
+
+        <img src="images/banner.1.png">
+
+        <div class="hero-text">
+
+            <h1>
+                Cozy Luxury
+            </h1>
+
+            <p>
+                Elegant pieces made for your space.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="slide">
+
+        <img src="images/banner.2.png">
+
+        <div class="hero-text">
+
+            <h1>
+                Premium Collection
+            </h1>
+
+            <p>
+                Discover our newest designs.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="slide">
+
+        <img src="images/banner.3.png">
+
+        <div class="hero-text">
+
+            <h1>
+                Beautiful Moments
+            </h1>
+
+            <p>
+                Luxury made simple.
+            </p>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ===================================== -->
+<!-- HERO -->
+<!-- ===================================== -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Every Imperfect Piece
+
+Tells A Beautiful Story
+
+</h1>
+
+<p>
+
+Handmade creations crafted with love,
+
+care, and creativity.
+
+</p>
+
+<a href="products.html" class="btn">
+
+Explore Collection
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- FEATURED PRODUCTS -->
+<!-- ===================================== -->
+<section class="recommended">
+
+<h2>
+You May Also Like ✨
+</h2>
+
+
+<div class="cards">
+
+<!-- products appear here -->
+
+</div>
+
+
+</section> 
+
+
+<section class="featured">
+
+<h2>
+
+Featured Creations
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<!-- CHANGE IMAGE HERE -->
+
+<img src="images/prd.1.png">
+
+<h3>
+
+Vanilla Velvet Candle 
+
+</h3>
+
+
+<p>
+
+Hand-poured soy candle with warm vanilla notes, creating a cozy and relaxing atmosphere.
+
+</p>
+
+<span>
+
+₱399
+
+</span>
+
+<button class="wishlist-btn">
+    ♡
+</button>
+</div>
+
+<div class="card">
+
+
+
+
+
+<img src="images/prd.5.png">
+
+<h3>
+
+Ceramic Aroma Diffuser
+
+</h3>
+
+<p>
+Elegant ceramic diffuser that combines style and aromatherapy.
+</p>
+
+<span>
+
+₱999
+
+</span>
+
+<button class="wishlist-btn">
+    ♡
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/prd.7.png">
+
+<h3>
+
+Luxury Gift Box
+
+</h3>
+
+<p>
+Includes a candle, diffuser, room spray, and personalized gift card.
+
+</p>
+
+<span>
+
+₱1,799
+
+</span>
+
+<button class="wishlist-btn">
+    ♡
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- ABOUT PREVIEW -->
+<!-- ===================================== -->
+
+<section class="about-preview">
+
+<div class="about-box">
+<center>
+<h2>
+
+Our Story
+
+</h2>
+
+<p>
+
+The Imperfect Piece began with a simple passion for creating handmade crafts that celebrate creativity, warmth, and individuality. Every item is carefully crafted to bring joy and preserve meaningful memories.
+
+</p>
+
+<a href="about.html" class="btn">
+
+Read More
+
+</a>
+
+</div>
+</center>
+</section>
+
+<div class="discount-box">
+
+<input 
+id="discount-code"
+placeholder="Enter discount code"
+>
+
+
+<button id="apply-discount">
+Apply
+</button>
+
+
+<p id="discount-message"></p>
+
+</div>
+
+<!-- ===================================== -->
+<!-- CUSTOMER REVIEWS -->
+<!-- ===================================== -->
+
+<section class="reviews">
+
+<h2>
+
+Customer Love
+
+</h2>
+
+<div class="review-container">
+
+                <div class="review-card">
+
+                <img src="images/cst2.jpg" 
+                height="20" width="20"alt="Customer 1">
+                <!-- CHANGE IMAGE HERE -->
+
+                <h3>Adriana</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    "The gift box is beatiful and exceeded my expectations. Highly recommended!"
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="images/cst1.jpg" height="20" width="20" alt="Customer 2">
+                <!-- CHANGE IMAGE HERE -->
+
+                <h3>Angela Salazi</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    "Excellent craftsmanship and very accommodating seller!"
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="images/cst3.jpg" height="20" width="20" alt="Customer 3">
+                <!-- CHANGE IMAGE HERE -->
+
+                <h3>Mia Vien</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    "Perfect gift for my boyfriend. Worth every peso."
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- REVIEW FORM -->
+
+<section class="review-form-section">
+
+
+<h2>
+Leave a Review ⭐
+</h2>
+
+
+<form id="review-form">
+
+
+<input 
+id="review-name"
+placeholder="Your Name"
+required
+>
+
+
+<textarea 
+id="review-message"
+placeholder="Your Review"
+required>
+</textarea>
+
+
+
+<select id="review-rating">
+
+
+<option value="5">
+★★★★★
+</option>
+
+
+<option value="4">
+★★★★☆
+</option>
+
+
+<option value="3">
+★★★☆☆
+</option>
+
+
+<option value="2">
+★★☆☆☆
+</option>
+
+
+<option value="1">
+★☆☆☆☆
+</option>
+
+
+</select>
+
+
+
+<button>
+Submit Review
+</button>
+
+
+</form>
+
+
+
+<div id="customer-reviews">
+
+</div>
+
+
+</section>
+
+
+
+<section class="faq">
+
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+
+
+<div class="faq-item">
+
+<button>
+How long is delivery?
+</button>
+
+<p>
+Delivery takes 3-7 business days.
+</p>
+
+</div>
+
+
+
+<div class="faq-item">
+
+<button>
+Do you accept returns?
+</button>
+
+<p>
+Yes, within the return period.
+</p>
+
+</div>
+
+
+
+<div class="faq-item">
+
+<button>
+Do you offer custom orders?
+</button>
+
+<p>
+Yes, contact us for custom designs.
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<!-- CUSTOMER REVIEWS -->
+
+<section class="review-section">
+
+<h2>
+Customer Reviews ⭐
+</h2>
+
+
+<form id="review-form">
+
+
+<input 
+id="review-name"
+placeholder="Your Name"
+required
+>
+
+
+<textarea 
+id="review-message"
+placeholder="Write your review..."
+required>
+</textarea>
+
+
+
+<select id="review-rating">
+
+<option value="5">
+★★★★★
+</option>
+
+<option value="4">
+★★★★☆
+</option>
+
+<option value="3">
+★★★☆☆
+</option>
+
+<option value="2">
+★★☆☆☆
+</option>
+
+<option value="1">
+★☆☆☆☆
+</option>
+
+</select>
+
+
+
+<!-- PHOTO UPLOAD -->
+
+<input 
+type="file"
+id="review-photo"
+accept="image/*"
+>
+
+
+
+<button type="submit">
+Submit Review
+</button>
+
+
+</form>
+
+
+
+<div id="customer-reviews">
+
+</div>
+
+
+</section>
+
+    <!-- ============================= -->
+    <!-- FOOTER -->
+    <!-- ============================= -->
+
+    <footer>
+
+        <h2>The Imperfect Piece</h2>
+
+        <p>
+            Crafted with love, cherished forever.
+        </p>
+
+        <div class="footer-links">
+<a img="images/FBlogo.png" href="https://www.facebook.com/share/1AXKk4q7U5/">Facebook</a>
+
+<a img="images/INlogo.png" href="https://www.instagram.com/_vvynix168?igsh=MTcxZW1xeWFrcXd3bQ==">Instagram</a>
+
+<a img="images/Tlogo.png" href="https://www.tiktok.com/@nh4vz_16?_r=1&_t=ZS-98KMjUM4XS8">TikTok</a>
+
+<a img="images/Tlogo.png" href="mailto:margallovhaniceeirenejane@gmail.com">Gmail</a>
+</div>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 The Imperfect Piece.
+            All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- ============================= -->
+    <!-- MUSIC -->
+    <!-- ============================= -->
+
+    <!-- CHANGE MUSIC HERE -->
+
+    <audio id="bgMusic" loop>
+
+        <source src="dl.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <button id="musicBtn">
+
+        🎵
+
+    </button>
+
+    <!-- ============================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ============================= -->
+
+
+<!-- QUICK VIEW MODAL -->
+
+
+<div class="quick-modal">
+
+
+<div class="quick-box">
+
+
+<button class="quick-close">
+✕
+</button>
+
+
+<img class="quick-image">
+
+
+
+<h2 class="quick-title">
+Product Name
+</h2>
+
+
+
+<p class="quick-description">
+Description
+</p>
+
+
+
+<h3 class="quick-price">
+₱0
+</h3>
+
+
+
+<div class="cart-icon" id="cartIcon">
+    🛒
+    <span class="cart-count">0</span>
+</div>
+
+</div>
+
+
+</div>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox">
+
+    <span class="lightbox-close">
+        ✕
+    </span>
+
+    <img class="lightbox-image">
+
+</div>
+
+
+<!-- ATMOSPHERE CONTROLS -->
+
+
+<button class="sound-btn">
+🎵
+</button>
+
+
+<button class="theme-btn">
+🌙
+</button>
+
+
+<div class="dust-container"></div>
+
+<script src="main.js"></script>
+<script src="music.js"></script>
+<script src="cart.js"></script>
+<script src="wishlist.js"></script>
+<script src="products.js"></script>
+<script src="quickview.js"></script>
+<script src="gallery.js"></script>
+<script src="reviews.js"></script>
+<script src="atmosphere.js"></script>
+<script src="recent.js"></script>
+<script src="slider.js"></script>
+
+</body>
+
+</html>
